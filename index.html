@@ -374,7 +374,7 @@ footer .links a{display:inline-flex;align-items:center;min-height:40px}
       </li>
       <li class="proj">
         <h3><a href="https://github.com/ALVAROI12/smartwatch-stress-detection" rel="noopener noreferrer">Wearable stress detection (MSEE thesis)</a></h3>
-        <p>Multi-dataset fusion of WESAD, EPM-E4 and PhysioNet — 96 subjects, 39 HR/HRV/EDA/temperature features. Optuna-tuned XGBoost at <span class="metric">94.5% accuracy</span> (95% CI 93.5–95.5), served through FastAPI.</p>
+        <p>Multi-dataset fusion of WESAD, EPM-E4 and PhysioNet — 96 subjects, 39 HR/HRV/EDA/temperature features. Optuna-tuned XGBoost, evaluated subject-wise at <span class="metric">72.0% leave-one-subject-out</span> on 6 classes, served through FastAPI. Now extended to five Empatica E4 datasets (132 subjects) in a manuscript under revision at IEEE JBHI.</p>
         <p class="stack">xgboost · optuna · bootstrap CIs · McNemar</p>
       </li>
       <li class="proj">
